@@ -204,6 +204,101 @@ G4	Compounding intelligence
 > **Note:** Establish baselines for each KPI and agree measurable targets with
 > business stakeholders. Review periodically.
 
+## KPIs
+
+The success of the Marketing Intelligence Platform is measured across four dimensions: speed to build, decision timeliness, measurable business effectiveness, and continuous learning.
+
+Each goal has a primary KPI that measures its intended business outcome and a supporting KPI that provides additional insight into its effectiveness.
+
+### KPI Overview
+
+```mermaid
+flowchart TB
+
+    subgraph G1["G1 — Build faster"]
+        direction LR
+        A1["Marketing idea"] -->|Measure elapsed time| A2["Approved ready-to-build design"]
+        A2 --- A3["↓ Time to design<br/>↑ Asset reuse"]
+    end
+
+    subgraph G2["G2 — Decide faster"]
+        direction LR
+        B1["Customer behavior"] -->|Measure elapsed time| B2["Actionable marketing decision"]
+        B2 --- B3["↓ Decision latency<br/>↑ Timely decisions"]
+    end
+
+    subgraph G3["G3 — Prove it worked"]
+        direction LR
+        C1["All completed initiatives"] --> C2["Initiatives with credible outcome evidence"]
+        C2 --- C3["↑ Evidence coverage<br/>↑ Incremental business value"]
+    end
+
+    subgraph G4["G4 — Learn from results"]
+        direction LR
+        D1["All new initiatives"] --> D2["Initiatives leveraging past learnings"]
+        D2 --- D3["↑ Learning adoption<br/>↑ Results capture and availability"]
+    end
+
+    G1 ~~~ G2
+    G2 ~~~ G3
+    G3 ~~~ G4
+
+    classDef build fill:#E8F0FE,stroke:#4285F4,color:#174EA6
+    classDef decide fill:#F3E8FF,stroke:#9333EA,color:#581C87
+    classDef prove fill:#DCFCE7,stroke:#16A34A,color:#14532D
+    classDef learn fill:#FFF4E5,stroke:#EA8C00,color:#92400E
+
+    classDef buildKPI fill:#DBEAFE,stroke:#4285F4,color:#174EA6,stroke-width:2px,font-weight:bold
+    classDef decideKPI fill:#E9D5FF,stroke:#9333EA,color:#581C87,stroke-width:2px,font-weight:bold
+    classDef proveKPI fill:#BBF7D0,stroke:#16A34A,color:#14532D,stroke-width:2px,font-weight:bold
+    classDef learnKPI fill:#FED7AA,stroke:#EA8C00,color:#92400E,stroke-width:2px,font-weight:bold
+
+    class A1,A2 build
+    class B1,B2 decide
+    class C1,C2 prove
+    class D1,D2 learn
+
+    class A3 buildKPI
+    class B3 decideKPI
+    class C3 proveKPI
+    class D3 learnKPI
+
+    style G1 fill:#F8FAFC,stroke:#93C5FD,color:#174EA6
+    style G2 fill:#FAF5FF,stroke:#D8B4FE,color:#581C87
+    style G3 fill:#F0FDF4,stroke:#86EFAC,color:#14532D
+    style G4 fill:#FFFBEB,stroke:#FDBA74,color:#92400E
+```
+
+**Legend:** ↓ Lower is better · ↑ Higher is better
+
+### What We Want to Measure
+
+| Goal | Key Business Question | Desired Outcome |
+| --- | --- | --- |
+| **G1 — Build faster** | How quickly can we turn an idea into an approved design? | Reduced design time and increased asset reuse |
+| **G2 — Decide faster** | How quickly can we respond to customer behavior? | Reduced decision latency and increased decision timeliness |
+| **G3 — Prove it worked** | Can we demonstrate the actual business impact? | Increased evidence coverage and measurable business value |
+| **G4 — Learn from results** | Are we getting smarter with every initiative? | Increased adoption of past learnings and availability of results |
+
+### KPI Definitions
+
+| Goal | Primary KPI | Supporting KPI |
+| --- | --- | --- |
+| **G1 — Build faster** | Time from marketing idea to approved ready-to-build design | Percentage of designs reusing existing assets |
+| **G2 — Decide faster** | Time from customer behavior to actionable marketing decision | Percentage of decisions made within expected time |
+| **G3 — Prove it worked** | Percentage of completed initiatives supported by credible evidence of business outcomes | Incremental business value demonstrated through experiments (revenue, conversion, retention) |
+| **G4 — Learn from results** | Percentage of new initiatives leveraging past learnings | Percentage of completed initiatives whose results are captured and made available for future use |
+
+### Measurement Guidelines
+
+- Establish a baseline for each KPI.
+- Agree on measurable targets with business stakeholders.
+- Establish consistent measurement definitions and methods.
+- Review KPI performance periodically and assess progress against agreed targets.
+
+> **Note:** KPI baselines and targets are to be established in collaboration with business stakeholders.
+
+
 ## Non-goals
 
 - **We don't train or operate models.** Client MLOps owns training, deployment,
