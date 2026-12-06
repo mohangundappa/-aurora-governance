@@ -194,18 +194,6 @@ G4	Compounding intelligence
 
 ## KPIs
 
-| Goal | Primary KPI | Supporting KPI |
-| --- | --- | --- |
-| G1 — Build faster | Time from marketing idea to approved ready-to-build design | Percentage of designs reusing existing assets |
-| G2 — Decide faster | Time from customer behavior to actionable marketing decision | Percentage of decisions made within expected time |
-| G3 — Prove it worked | Percentage of completed initiatives supported by credible evidence of business outcomes | Incremental business value demonstrated through experiments (revenue, conversion, retention) |
-| G4 — Learn from results | Percentage of new initiatives leveraging past learnings | Percentage of completed initiatives whose results are captured and made available for future use |
-
-> **Note:** Establish baselines for each KPI and agree measurable targets with
-> business stakeholders. Review periodically.
-
-## KPIs
-
 The success of the Marketing Intelligence Platform is measured across four dimensions: speed to build, decision timeliness, measurable business effectiveness, and continuous learning.
 
 Each goal has a primary KPI that measures its intended business outcome and a supporting KPI that provides additional insight into its effectiveness.
