@@ -79,7 +79,6 @@ flowchart LR
     linkStyle 4,5,6,7,8 stroke:#9333EA,stroke-width:2px
 
 ```
-
 ### G3 — Prove it worked
 
 Define what success looks like before launching a campaign or model. Measure
@@ -117,7 +116,6 @@ flowchart LR
     style Before fill:#F8FAFC,stroke:#CBD5E1,stroke-dasharray:5 5
 
 ```
-
 ### G4 — Learn from results
 
 Capture real performance so the next idea starts smarter. Reuse what worked,
@@ -154,7 +152,6 @@ flowchart LR
     class I outcome
 
 ```
-
 ## How the goals collectively deliver value
 
 ```mermaid
@@ -192,7 +189,6 @@ block-beta
 | G2 | Decision timeliness |
 | G3 | Measurable effectiveness |
 | G4 | Compounding intelligence |
-
 
 ## KPIs
 
@@ -258,7 +254,6 @@ flowchart TB
     style G3 fill:#F0FDF4,stroke:#86EFAC,color:#14532D
     style G4 fill:#FFFBEB,stroke:#FDBA74,color:#92400E
 ```
-
 **Legend:** ↓ Lower is better · ↑ Higher is better
 
 ### What We Want to Measure
@@ -386,18 +381,6 @@ flowchart TB
 | NG4 — We don't fake trust | Trust and governance | Verify, not assume |
 
 > **Important:** These boundaries do not prohibit automation. Approved fixed rules may drive automated actions within defined limits. AI assists with discovery, design, recommendations, and explanations without assuming human approval authority.
-
-
-
-## Use case index
-
-Full summaries are in [use-cases.md](use-cases.md).
-
-| Range | Plane | Use cases |
-| --- | --- | --- |
-| UC-01–UC-09 | Design plane (Aurora Model Studio) | UC-01 catalog, UC-02 reuse, UC-03 feasibility, UC-04 targeting, UC-05 features, UC-06 experiment design, UC-07 handoff, UC-08 explainability, UC-09 re-import |
-| UC-10–UC-15 | Runtime plane (Aurora Intelligence) | UC-10 ingest, UC-11 signals, UC-12 decisions, UC-13 activation, UC-14 experiments, UC-15 agent workforce |
-| UC-16 | Both planes | PerformanceReport feedback loop |
 
 ## Drift test
 
