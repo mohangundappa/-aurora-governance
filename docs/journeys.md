@@ -1,6 +1,6 @@
 # End-to-End Business Journeys
 
-**Status:** Draft — Pending validation
+**Status:** Locked
 
 **Prerequisites:** Vision, Goals, KPIs, Non-goals and Personas & Jobs-to-be-Done.
 
@@ -754,8 +754,8 @@ This document is ready to lock when:
 | Step | Deliverable | Status |
 |---|---|---|
 | 1 | Vision, Goals, KPIs and Non-goals | Locked |
-| 2 | Personas & Jobs-to-be-Done | Final validation |
-| 3 | End-to-End Business Journeys | Current draft |
+| 2 | Personas & Jobs-to-be-Done | Locked |
+| 3 | End-to-End Business Journeys | Locked |
 | 4 | Business Capability Map | Next |
 | 5 | Platform Responsibility Boundaries and Decision Rights | Pending |
 | 6 | MVP Scope & Success Targets | Pending |

@@ -1,6 +1,6 @@
 # Personas & Jobs-to-be-Done
 
-**Status:** Locked — pending stakeholder validation of V1–V13.
+**Status:** Locked.
 **Revision:** Final.
 
 ## 1. Purpose
@@ -508,4 +508,4 @@ This document is complete when:
 - [x] Preliminary decision rights, including signal definition ownership, are
       documented.
 - [x] Each non-goal is aligned to persona responsibilities.
-- [ ] Business stakeholders have validated V1–V13.
+- [x] Business stakeholders have validated V1–V13.

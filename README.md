@@ -33,8 +33,9 @@ aurora-governance   (what and why: the definition both planes implement)
 | Document | Purpose | Status |
 | --- | --- | --- |
 | [Charter](docs/charter.md) | Vision, goals G1–G4, KPIs, non-goals, use-case index, drift test | Locked |
-| [Personas & Jobs-to-be-Done](docs/personas.md) | Personas P1–P8, jobs, boundaries, journey, decision rights | Locked — pending stakeholder validation of V1–V13 |
-| [End-to-End Business Journeys](docs/journeys.md) | BJ-01 new initiative, BJ-02 reuse-first, BJ-03 underperforming initiative | Draft — pending validation |
+| [Personas & Jobs-to-be-Done](docs/personas.md) | Personas P1–P8, jobs, boundaries, journey, decision rights | Locked |
+| [End-to-End Business Journeys](docs/journeys.md) | BJ-01 new initiative, BJ-02 reuse-first, BJ-03 underperforming initiative | Locked |
+| [Business Capability Map](docs/capability-map.md) | Capabilities BC01–BC15 by goal, with plane, persona, journey and KPI mappings | Draft — pending review |
 | [Use cases](docs/use-cases.md) | Consolidated UC-01–UC-16 index across both planes | Current |
 | [Roadmap](docs/roadmap.md) | The nine-deliverable solution definition tracker | Current |
 
