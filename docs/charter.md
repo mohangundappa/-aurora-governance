@@ -86,6 +86,38 @@ Define what success looks like before launching a campaign or model. Measure
 actual results against agreed success metrics and baselines. Use experiments
 wherever possible to understand what made the difference.
 
+```mermaid
+flowchart LR
+    subgraph Before["Before launch"]
+        direction TB
+        A["Success metrics"]
+        B["Baseline"]
+        C["Experiment design<br/>where feasible"]
+    end
+
+    Before --> D(["Launch"])
+    D --> E["Actual results"]
+
+    Before --> F["Evaluate"]
+    E --> F
+
+    F --> G["What improved?"]
+    F --> H["By how much?"]
+    F --> I["What made<br/>the difference?"]
+
+    classDef plan fill:#EFF6FF,stroke:#93C5FD,color:#1E40AF
+    classDef launch fill:#F1F5F9,stroke:#94A3B8,color:#334155
+    classDef evaluate fill:#DCFCE7,stroke:#16A34A,color:#166534,stroke-width:2px
+    classDef evidence fill:#F0FDF4,stroke:#86EFAC,color:#166534
+
+    class A,B,C plan
+    class D,E launch
+    class F evaluate
+    class G,H,I evidence
+    style Before fill:#F8FAFC,stroke:#CBD5E1,stroke-dasharray:5 5
+
+```
+
 ### G4 — Learn from results
 
 Capture real performance so the next idea starts smarter. Reuse what worked,
