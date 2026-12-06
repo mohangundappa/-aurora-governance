@@ -286,9 +286,6 @@ flowchart TB
 
 > **Note:** KPI baselines and targets are to be established in collaboration with business stakeholders.
 
-
-## Non-goals
-
 ## Non-goals
 
 The Marketing Intelligence Platform augments existing enterprise capabilities while maintaining clear boundaries for system ownership, decision authority, and governance. These boundaries prevent unnecessary duplication of capabilities, preserve human accountability, and establish trust.
