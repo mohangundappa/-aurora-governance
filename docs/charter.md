@@ -51,6 +51,35 @@ Turn customer behavior into timely marketing decisions — not days later in a
 batch report. Help marketing teams determine what action to take, when to take
 it and under what conditions.
 
+```mermaid
+flowchart LR
+    A["Customer<br/>behavior"] --> B["Customer signal"]
+
+    B --> C["Traditional approach"]
+    C --> D["Batch report"]
+    D --> E["Delayed decision"]
+
+    B --> F["Marketing intelligence"]
+    F --> G["Timely decision"]
+
+    G --> H1["What action?"]
+    G --> H2["When?"]
+    G --> H3["Under what conditions?"]
+
+    classDef input fill:#F1F5F9,stroke:#94A3B8,color:#334155
+    classDef traditional fill:#FEF2F2,stroke:#FCA5A5,color:#991B1B
+    classDef intelligence fill:#F3E8FF,stroke:#9333EA,color:#581C87,stroke-width:2px
+    classDef outcome fill:#DCFCE7,stroke:#16A34A,color:#166534,stroke-width:2px
+
+    class A,B input
+    class C,D,E traditional
+    class F,G intelligence
+    class H1,H2,H3 outcome
+    linkStyle 1,2,3 stroke:#EF4444,stroke-width:1.5px,stroke-dasharray:5 5
+    linkStyle 4,5,6,7,8 stroke:#9333EA,stroke-width:2px
+
+```
+
 ### G3 — Prove it worked
 
 Define what success looks like before launching a campaign or model. Measure
