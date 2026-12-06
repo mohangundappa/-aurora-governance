@@ -123,6 +123,38 @@ flowchart LR
 Capture real performance so the next idea starts smarter. Reuse what worked,
 improve what underperformed and retire what no longer delivers value.
 
+```mermaid
+flowchart LR
+    A["Actual<br/>performance"] --> B{"Evaluate<br/>effectiveness"}
+
+    B -->|Performing well| C["Reuse"]
+    B -->|Underperforming| D["Improve"]
+    B -->|No longer valuable| E["Retire"]
+
+    C --> F["Reusable intelligence"]
+    D --> G["Improved intelligence"]
+    E --> H["Historical learnings"]
+
+    F --> I["Next marketing idea"]
+    G --> I
+    H --> I
+
+    classDef input fill:#F1F5F9,stroke:#94A3B8,color:#334155
+    classDef review fill:#FFF4E5,stroke:#EA8C00,color:#92400E,stroke-width:2px
+    classDef reuse fill:#DCFCE7,stroke:#16A34A,color:#166534
+    classDef improve fill:#FEF3C7,stroke:#D97706,color:#92400E
+    classDef retire fill:#FEE2E2,stroke:#EF4444,color:#991B1B
+    classDef outcome fill:#DBEAFE,stroke:#2563EB,color:#1E40AF,stroke-width:2px
+
+    class A,F,G,H input
+    class B review
+    class C reuse
+    class D improve
+    class E retire
+    class I outcome
+
+```
+
 ## KPIs
 
 | Goal | Primary KPI | Supporting KPI |
