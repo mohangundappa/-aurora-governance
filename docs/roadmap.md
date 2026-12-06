@@ -9,8 +9,8 @@ stakeholder decision.
 | --- | --- | --- | --- |
 | 1 | Vision, Goals, KPIs, and Non-goals | **Locked** | [charter.md](charter.md) |
 | 2 | Personas & Jobs-to-be-Done | **Locked — pending stakeholder validation** of V1–V13 | [personas.md](personas.md) |
-| 3 | End-to-End Business Journeys | **Next** | — |
-| 4 | Business Capability Map | Not started | — |
+| 3 | End-to-End Business Journeys | **Draft — pending validation** | [journeys.md](journeys.md) |
+| 4 | Business Capability Map | **Next** | — |
 | 5 | Platform Responsibility Boundaries and Decision Rights | Not started | — |
 | 6 | MVP Scope & Success Targets | Not started | — |
 | 7 | Architecture Tenets | Not started | — |
@@ -27,15 +27,16 @@ Personas P1–P8, jobs-to-be-done, responsibility boundaries, the 12-step journe
 and preliminary decision rights. Stakeholders must still validate questions
 V1–V13.
 
-## 3. End-to-End Business Journeys — Next
+## 3. End-to-End Business Journeys — Draft, pending validation
 
-Three journeys, each with a happy path and unhappy paths:
+Three journeys, each with a successful path and unhappy paths. See
+[journeys.md](journeys.md).
 
-| Journey | Scenario | Example unhappy paths |
-| --- | --- | --- |
-| J1 — New initiative | A marketing idea with no suitable existing asset goes from intake to an authorized verdict | Data is not feasible; governance blocks the design; insufficient experiment sample |
-| J2 — Reuse-first | A new idea is largely satisfied by an existing model, segment, rule, or past experiment | Reuse candidate fails fit on population or horizon; reused asset was previously retired |
-| J3 — Underperforming: iterate or retire | A deployed initiative misses its agreed success metrics | Evidence is inconclusive; Business Owner overrides or defers the verdict |
+| ID | Journey | Business question | Primary goals |
+| --- | --- | --- | --- |
+| BJ-01 | New Marketing Initiative | Can we turn a new marketing idea into a proven business outcome? | G1, G2, G3, G4 |
+| BJ-02 | Reuse-First Marketing Initiative | Can we deliver faster by reusing what already exists? | G1, G4 |
+| BJ-03 | Underperforming Initiative | Can we learn from poor or inconclusive results and take appropriate action? | G3, G4 |
 
 ## 4. Business Capability Map
 
