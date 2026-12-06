@@ -8,8 +8,8 @@ stakeholder decision.
 | # | Deliverable | Status | Document |
 | --- | --- | --- | --- |
 | 1 | Vision, Goals, KPIs, and Non-goals | **Locked** | [charter.md](charter.md) |
-| 2 | Personas & Jobs-to-be-Done | **Locked — pending stakeholder validation** of V1–V13 | [personas.md](personas.md) |
-| 3 | End-to-End Business Journeys | **Draft — pending validation** | [journeys.md](journeys.md) |
+| 2 | Personas & Jobs-to-be-Done | **Locked** | [personas.md](personas.md) |
+| 3 | End-to-End Business Journeys | **Locked** | [journeys.md](journeys.md) |
 | 4 | Business Capability Map | **Next** | — |
 | 5 | Platform Responsibility Boundaries and Decision Rights | Not started | — |
 | 6 | MVP Scope & Success Targets | Not started | — |
@@ -21,13 +21,12 @@ stakeholder decision.
 
 The vision, goals G1–G4, KPIs, non-goals, use-case index, and drift test.
 
-## 2. Personas & Jobs-to-be-Done — Locked, pending stakeholder validation
+## 2. Personas & Jobs-to-be-Done — Locked
 
 Personas P1–P8, jobs-to-be-done, responsibility boundaries, the 12-step journey,
-and preliminary decision rights. Stakeholders must still validate questions
-V1–V13.
+and preliminary decision rights.
 
-## 3. End-to-End Business Journeys — Draft, pending validation
+## 3. End-to-End Business Journeys — Locked
 
 Three journeys, each with a successful path and unhappy paths. See
 [journeys.md](journeys.md).
