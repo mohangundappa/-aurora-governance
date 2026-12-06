@@ -2,9 +2,7 @@
 
 **Status:** Locked
 
-This charter defines why the Aurora platform exists and how every capability in
-Aurora Model Studio (design plane) and Aurora Intelligence (runtime plane) is
-judged. Changes require an explicit, recorded business stakeholder decision.
+This charter defines why the Aurora platform exists.
 
 ## Vision
 
