@@ -155,6 +155,43 @@ flowchart LR
 
 ```
 
+## How the goals collectively deliver value
+
+```mermaid
+block-beta
+    columns 3
+
+    space G1["G1 · SPEED TO BUILD<br/><b>Build faster</b><br/>Reuse and design"] space
+
+    G4["G4 · LEARNING<br/><b>Learn from results</b><br/>Improve and reuse"] CENTER(("Continuous<br/>Marketing<br/>Intelligence<br/>Lifecycle")) G2["G2 · TIMELINESS<br/><b>Decide faster</b><br/>Signals to action"]
+
+    space G3["G3 · EVIDENCE<br/><b>Prove it worked</b><br/>Measure and validate"] space
+
+    G1 --> G2
+    G2 --> G3
+    G3 --> G4
+    G4 --> G1
+
+    classDef build fill:#E8F0FE,stroke:#4285F4,color:#174EA6,stroke-width:2px,rx:12,ry:12
+    classDef decide fill:#F3E8FF,stroke:#9333EA,color:#581C87,stroke-width:2px,rx:12,ry:12
+    classDef prove fill:#DCFCE7,stroke:#16A34A,color:#14532D,stroke-width:2px,rx:12,ry:12
+    classDef learn fill:#FFF4E5,stroke:#EA8C00,color:#92400E,stroke-width:2px,rx:12,ry:12
+    classDef center fill:#F8FAFC,stroke:#94A3B8,color:#334155,stroke-width:1.5px,stroke-dasharray:4 3,font-weight:bold
+
+    class G1 build
+    class G2 decide
+    class G3 prove
+    class G4 learn
+    class CENTER center
+
+```
+
+Goal	Collective business value
+G1	Speed to market
+G2	Decision timeliness
+G3	Measurable effectiveness
+G4	Compounding intelligence
+
 ## KPIs
 
 | Goal | Primary KPI | Supporting KPI |
