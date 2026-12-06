@@ -16,6 +16,35 @@ Don't start from scratch. Discover existing models, customer segments, business
 rules and past experiments. Reuse what is relevant and quickly turn marketing
 ideas into ready-to-build designs.
 
+```mermaid
+flowchart LR
+    A(["New marketing<br/>idea"])
+
+    subgraph Assets["Existing intelligence"]
+        direction TB
+        B1["Models"]
+        B2["Customer segments"]
+        B3["Business rules"]
+        B4["Past experiments"]
+    end
+
+    A --> C["Discover and reuse"]
+    Assets --> C
+    C --> D["Ready-to-build<br/>design"]
+
+    classDef input fill:#F1F5F9,stroke:#94A3B8,color:#334155
+    classDef asset fill:#EFF6FF,stroke:#93C5FD,color:#1E40AF
+    classDef process fill:#DBEAFE,stroke:#3B82F6,color:#1E40AF,stroke-width:2px
+    classDef outcome fill:#DCFCE7,stroke:#16A34A,color:#166534,stroke-width:2px
+
+    class A input
+    class B1,B2,B3,B4 asset
+    class C process
+    class D outcome
+    style Assets fill:#F8FAFC,stroke:#CBD5E1,stroke-dasharray:5 5
+
+```
+
 ### G2 — Decide faster
 
 Turn customer behavior into timely marketing decisions — not days later in a
