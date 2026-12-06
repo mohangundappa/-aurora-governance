@@ -186,11 +186,13 @@ block-beta
 
 ```
 
-Goal	Collective business value
-G1	Speed to market
-G2	Decision timeliness
-G3	Measurable effectiveness
-G4	Compounding intelligence
+| Goal | Collective business value |
+| --- | --- |
+| G1 | Speed to market |
+| G2 | Decision timeliness |
+| G3 | Measurable effectiveness |
+| G4 | Compounding intelligence |
+
 
 ## KPIs
 
