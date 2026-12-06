@@ -289,29 +289,28 @@ flowchart TB
 
 ## Non-goals
 
-- **We don't train or operate models.** Client MLOps owns training, deployment,
-  monitoring, and retraining.
-- **We don't replace the CDP.** The client's customer data platform remains the
-  system of record for profile, consent, identity, and audiences.
-- **AI never makes the final call.** AI discovers, drafts, recommends, and
-  explains. Humans approve strategies and business rules. Approved fixed rules
-  determine numerical outcomes and may drive automated actions within defined
-  limits.
-- **We don't fake trust.** Self-declared approvals are not authenticated
-  approvals. Communicate limitations until proper identity, access control, and
-  approval mechanisms exist.
-
 ## Non-goals
 
-The Marketing Intelligence Platform augments existing enterprise capabilities without replacing established systems, transferring business decision authority to AI, or bypassing governance controls.
+The Marketing Intelligence Platform augments existing enterprise capabilities while maintaining clear boundaries for system ownership, decision authority, and governance. These boundaries prevent unnecessary duplication of capabilities, preserve human accountability, and establish trust.
+
+### Non-goal Definitions
+
+- **NG1 — Model lifecycle management is outside the current scope.** Model training, deployment, monitoring, and retraining are expected to be handled by existing client MLOps capabilities. Future responsibilities may evolve based on business needs and architectural alignment.
+
+- **NG2 — We don't replace the CDP.** The client's customer data platform remains the system of record for profile, consent, identity, and audiences.
+
+- **NG3 — AI never makes the final call.** AI discovers, drafts, recommends, and explains. Humans approve strategies and business rules. Approved fixed rules determine numerical outcomes and may drive automated actions within defined limits.
+
+- **NG4 — We don't fake trust.** Self-declared approvals are not authenticated approvals. Communicate limitations until proper identity, access control, and approval mechanisms exist.
 
 ### Responsibility Boundaries
 
 ```mermaid
 flowchart TB
+
     subgraph PLATFORM["Marketing Intelligence Platform"]
         direction TB
-        A["Discover · Design · Recommend · Explain"]
+        A["Discover · Design · Draft · Recommend · Explain"]
         B["Evaluate using approved fixed rules"]
         A ~~~ B
     end
@@ -321,87 +320,74 @@ flowchart TB
     PLATFORM --- HUMAN
     PLATFORM --- TRUST
 
-    subgraph MLOPS["Model lifecycle"]
+    subgraph MLOPS["NG1 — Current scope boundary"]
         direction TB
         M1["Client MLOps"]
         M2["Train · Deploy<br/>Monitor · Retrain"]
+        M3["Responsibilities may evolve"]
         M1 --- M2
+        M2 ~~~ M3
     end
 
-    subgraph CDP["Customer data"]
+    subgraph CDP["NG2 — System ownership boundary"]
         direction TB
         C1["Client CDP"]
         C2["Profile · Consent<br/>Identity · Audiences"]
+        C3["Remains the system of record"]
         C1 --- C2
+        C2 ~~~ C3
     end
 
-    subgraph HUMAN["Decision authority"]
+    subgraph HUMAN["NG3 — Decision authority boundary"]
         direction TB
         H1["Authorized humans"]
         H2["Approve strategies<br/>and business rules"]
+        H3["Retain approval authority"]
         H1 --- H2
+        H2 ~~~ H3
     end
 
-    subgraph TRUST["Trust and governance"]
+    subgraph TRUST["NG4 — Governance boundary"]
         direction TB
         T1["Authenticated controls"]
         T2["Identity · Access control<br/>Verified approvals"]
+        T3["Trust must be established"]
         T1 --- T2
+        T2 ~~~ T3
     end
 
     classDef platform fill:#DBEAFE,stroke:#2563EB,color:#1E40AF,stroke-width:2px
     classDef owner fill:#F1F5F9,stroke:#64748B,color:#334155,font-weight:bold
     classDef responsibility fill:#FFFFFF,stroke:#CBD5E1,color:#334155
+    classDef flexible fill:#FFF4E5,stroke:#EA8C00,color:#92400E
+    classDef principle fill:#F1F5F9,stroke:#64748B,color:#334155,font-weight:bold
 
     class A,B platform
     class M1,C1,H1,T1 owner
     class M2,C2,H2,T2 responsibility
+    class M3 flexible
+    class C3,H3,T3 principle
 
     style PLATFORM fill:#EFF6FF,stroke:#2563EB,stroke-width:2px,color:#1E40AF
-    style MLOPS fill:#F8FAFC,stroke:#94A3B8,stroke-dasharray:5 3,color:#334155
-    style CDP fill:#F8FAFC,stroke:#94A3B8,stroke-dasharray:5 3,color:#334155
-    style HUMAN fill:#F8FAFC,stroke:#94A3B8,stroke-dasharray:5 3,color:#334155
-    style TRUST fill:#F8FAFC,stroke:#94A3B8,stroke-dasharray:5 3,color:#334155
+    style MLOPS fill:#FFFBEB,stroke:#EA8C00,stroke-dasharray:5 3,color:#92400E
+    style CDP fill:#F8FAFC,stroke:#64748B,color:#334155
+    style HUMAN fill:#F8FAFC,stroke:#64748B,color:#334155
+    style TRUST fill:#F8FAFC,stroke:#64748B,color:#334155
 ```
 
-*The diagram represents responsibility and authority boundaries, not technical integrations or deployment boundaries.*
-
-### Non-goal Definitions
-
-#### NG1 — We don't train or operate models
-
-Client MLOps owns training, deployment, monitoring, and retraining.
-
-**Boundary principle:** Design, not operate.
-
-#### NG2 — We don't replace the CDP
-
-The client's customer data platform remains the system of record for profile, consent, identity, and audiences.
-
-**Boundary principle:** Use, not own.
-
-#### NG3 — AI never makes the final call
-
-AI discovers, drafts, recommends, and explains. Humans approve strategies and business rules. Approved fixed rules determine numerical outcomes and may drive automated actions within defined limits.
-
-**Boundary principle:** Recommend, not authorize.
-
-#### NG4 — We don't fake trust
-
-Self-declared approvals are not authenticated approvals. Communicate limitations until proper identity, access control, and approval mechanisms exist.
-
-**Boundary principle:** Verify, not assume.
+*The diagram represents responsibility and authority boundaries, not technical integrations or deployment boundaries. The dashed boundary represents the current scope, which may evolve.*
 
 ### Boundaries at a Glance
 
-| Non-goal | Boundary | Principle |
+| Non-goal | Boundary Type | Guiding Principle |
 | --- | --- | --- |
-| NG1 — Model lifecycle | Client MLOps retains operational ownership | Design, not operate |
-| NG2 — Customer data | Client CDP remains the system of record | Use, not own |
-| NG3 — Decision authority | Humans retain approval authority; approved fixed rules govern deterministic execution | Recommend, not authorize |
-| NG4 — Trust and governance | Trust requires authenticated identity, access control, and approvals | Verify, not assume |
+| NG1 — Model lifecycle management | Current scope | Leverage existing capabilities |
+| NG2 — We don't replace the CDP | System ownership | Use, not replace |
+| NG3 — AI never makes the final call | Decision authority | Recommend, not authorize |
+| NG4 — We don't fake trust | Trust and governance | Verify, not assume |
 
-> **Note:** These boundaries do not prohibit automation. They ensure that automation operates within approved business rules, defined limits, and appropriate governance controls without transferring approval authority to AI.
+> **Important:** These boundaries do not prohibit automation. Approved fixed rules may drive automated actions within defined limits. AI assists with discovery, design, recommendations, and explanations without assuming human approval authority.
+
 
 
 ## Use case index
