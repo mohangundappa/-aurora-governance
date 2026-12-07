@@ -5,7 +5,7 @@
 
 ## 1. Purpose
 
-This document defines 
+This document defines\
   a) who the Aurora platform serves,\
   b) what each person is trying to get done,\
   c) where each person's responsibility starts and stops, and\
