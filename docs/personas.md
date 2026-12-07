@@ -5,9 +5,11 @@
 
 ## 1. Purpose
 
-This document defines who the Aurora platform serves, what each person is trying
-to get done, where each person's responsibility starts and stops, and how each
-persona contributes to the charter goals ([G1–G4](charter.md#goals)).
+This document defines 
+  a) who the Aurora platform serves, 
+  b) what each person is trying to get done, 
+  c) where each person's responsibility starts and stops, and 
+  d) How each persona contributes to the charter goals
 
 It is the reference for:
 
