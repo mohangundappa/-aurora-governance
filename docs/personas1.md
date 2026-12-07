@@ -10,7 +10,7 @@ Personas represent responsibilities, not job titles. One person may hold several
 
 ## 2. Who does what?
 
-| Persona | Jobs-to-be-done and expected outcome | Accountability boundary |
+| Persona         | Jobs-to-be-done and expected outcome | Accountability boundary |
 | --- | --- | --- |
 | **P1 · Marketing Strategist** | Capture intent, audience and hypothesis; discover similar initiatives; agree success criteria before launch; learn from verdicts. | Owns marketing intent and proposed success measures, not technical design or approval. |
 | **P2 · Marketing Business Owner** | Approve strategy, metrics, baselines and rules; confirm design fit; authorize verdicts; review portfolio value. | Owns business outcomes and consequential business approvals, not design or compliance review. |
