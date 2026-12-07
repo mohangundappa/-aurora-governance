@@ -7,19 +7,19 @@
 
 This document defines  
   
-  a) who the Aurora platform serves,\
-  b) what each person is trying to get done,\
-  c) where each person's responsibility starts and stops, and\
+  a) Who the Aurora platform serves,\
+  b) What each person is trying to get done,\
+  c) Where each person's responsibility starts and stops, and\
   d) How each persona contributes to the charter goals\
 
 It is the reference for:
-
-- deciding which persona a capability serves and which goal it advances;
-- separating people who **define intent**, **author designs**, **approve**,
-  **operate**, and **execute**, so that accountability is never blurred;
-- keeping the platform inside its [non-goals](charter.md#non-goals): we do not
+  
+- Deciding which persona a capability serves and which goal it advances;  
+- Separating people who **define intent**, **author designs**, **approve**,
+  **operate**, and **execute**, so that accountability is never blurred;  
+- Keeping the platform inside its [non-goals](charter.md#non-goals): we do not
   train or operate models, replace the CDP, let AI make the final call, or fake
-  trust.
+  trust.  
 
 Personas describe responsibilities, not job titles. One person may hold more
 than one persona in a small team, but the responsibilities and decision rights
