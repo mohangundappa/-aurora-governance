@@ -7,10 +7,10 @@
 
 This document defines  
   
-  a) Who the Aurora platform serves,\
-  b) What each person is trying to get done,\
-  c) Where each person's responsibility starts and stops, and\
-  d) How each persona contributes to the charter goals\
+  a) Who the Aurora platform serves,  
+  b) What each person is trying to get done,  
+  c) Where each person's responsibility starts and stops, and  
+  d) How each persona contributes to the charter goals. 
 
 It is the reference for:
   
