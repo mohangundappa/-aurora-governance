@@ -14,9 +14,9 @@ This document defines
 
 It is the reference for:
   
-- Deciding which persona a capability serves and which goal it advances;  
+- Deciding which persona a capability serves and which goal it advances  
 - Separating people who **define intent**, **author designs**, **approve**,
-  **operate**, and **execute**, so that accountability is never blurred;  
+  **operate**, and **execute**, so that accountability is never blurred  
 - Keeping the platform inside its [non-goals](charter.md#non-goals): we do not
   train or operate models, replace the CDP, let AI make the final call, or fake
   trust.  
